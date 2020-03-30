@@ -17,5 +17,7 @@ Les champs limitent la production de miel, cela incite le joueur à conquérir d
 Les abeilles ont un coût d'entretien, plus de miel = plus de troupes<br>
 Améliorations permet par exemple d'augmenter la production générale de miel, ou alors sur des champs spécifiques.<br>
 Golden Popo permet d'acheter des améliorations significatives <br>
+Les autres ruches n'attaquent pas<br>
+Combat, troupes, règles, rendement abeille, on gère une ruche, créer troupes, tuer
 
 

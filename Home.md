@@ -1,6 +1,6 @@
 
 
-- Ruche (de base reine des abeilles):<b>
+- Ruche (de base reine des abeilles):<br>
      Miel
      Golden Popo ( C'est la ressource rare du jeu que l'on récupère en attaquant les territoires )
      champs

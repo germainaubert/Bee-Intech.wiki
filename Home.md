@@ -1,11 +1,19 @@
-Acteurs:
-- Ruche (de base reine des abeilles)
-- Abeille (enfant de ruche)
+- Ruche (de base reine des abeilles):
+     Miel
+     Golden Popo ( C'est la ressource rare du jeu que l'on récupère en attaquant les territoires )
+     champs
+- Abeilles:
+     Différents types d'abeilles
+     Quantités
+- Territoires : 
+     Attaque de ruches à la clash of clans avec des troupes différentes
+     Possède un certain nombre de champs
+- Champs:
+     Types de champs
 
-Ressources : 
--Miel
--Golden Popo ( C'est la ressource rare du jeu )
+Les champs limitent la production de miel, cela incite le joueur à conquérir des territoires.
+Les abeilles ont un coût d'entretien, plus de miel = plus de troupes
+Améliorations permet par exemple d'augmenter la production générale de miel, ou alors sur des champs spécifiques.
+Golden Popo permet d'acheter des améliorations significatives 
 
-Système de conquête : 
-- Attaque de ruches à la clash of clans avec des troupes différentes 
 

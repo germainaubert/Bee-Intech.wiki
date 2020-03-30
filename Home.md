@@ -1,4 +1,4 @@
-
+Vous aimez le capitalisme à outrance ? Oui ?! Alors ce jeu est fait pour vous ! Votre mission consiste à gérer une Ruche et de la faire proliférer. Entre gestion de vos unités et conquête du monde vous pourrez mettre à profit l'esprit de jeune entrepreneur qui sommeil en vous depuis toujours, tout en sauvant les abeilles !<br>
 
 - Ruche (de base reine des abeilles):<br>
      Miel<br>

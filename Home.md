@@ -25,5 +25,7 @@ Le joueur peut gérer ses troupes (abeilles ouvrières, combatantes et autres). 
 Le joueur peut créer les unités qu'il souhaite, cependant la Reine ne peut pas pondre plusieurs œufs en un coup. Les unités ont un un temps de création qui diffère selon le type d'unité. Par exemple le joueur demande 100 ouvrières, si un ouvrier met 1sec à se créer alors il faudra attendre 100sec pour avoir la totalité de ces unités.<br>
 La ruche possède un niveau qui peut être amélioré grâce au Golden Popo, les niveaux permettent de débloquer de nouvelles unités.
 Les combats se déroulent de la manière suivante: le joueur déploie des unités (à gauche de l'ecran) qui vont entrer en confrontation avec les unités ennemies (à droite), elles vont se battre jusqu'à ce qu'un des deux camps perdent la bataille.<br>
-Le but du jeu est de produire le plus de miel possible.<br>
+Le but du jeu est de conquérir tous les territoires.<br>
+Le joueur décide d'engager une bataille quand il le souhaite
+Plus le joueur avance, plus les territoires sont durs à conquérir.<br>
 (Si le temps le permet): Le joueur peut contrôler (touches directionnelles) une abeille lorsqu'il est sur l'interface principale, et produire du miel en faisant des aller-retours sur des fleurs puis la ruche.

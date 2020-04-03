@@ -3,18 +3,18 @@ Vous aimez le capitalisme à outrance ? Oui ?! Alors ce jeu est fait pour vous !
 - Ruche (de base reine des abeilles):<br>
      Miel<br>
      Golden Popo ( C'est la ressource rare du jeu que l'on récupère en attaquant les territoires )<br>
-     champs<br>
+     champs:<br>
+          Les champs limitent la production de miel, cela incite le joueur à conquérir des territoires.<br>
 - Abeilles:<br>
+     Les abeilles ont un coût d'entretien, plus de miel = plus de troupes<br>
      Différents types d'abeilles<br>
      Quantités<br>
 - Territoires : <br>
-     Attaque de ruches à la clash of clans avec des troupes différentes<br>
-     Possède un certain nombre de champs<br>
-- Champs:<br>
-     Types de champs<br>
+     
 
-Les champs limitent la production de miel, cela incite le joueur à conquérir des territoires.<br>
-Les abeilles ont un coût d'entretien, plus de miel = plus de troupes<br>
+
+
+
 Améliorations permet par exemple d'augmenter la production générale de miel, de diminuer le temps de création d'une unité, d'améliorer les capacités des abeilles.<br>
 Golden Popo permet d'acheter des améliorations significatives <br>
 Les autres ruches n'attaquent pas, un territoire conquis l'est définitivement (susceptible de changer)<br>

@@ -39,12 +39,12 @@ Les autres ruches n'attaquent pas, un territoire conquis l'est définitivement (
 Une fois une ruche (=territoire) conquis, les abeilles de cette dernière se rallient aux troupes du joueur. De plus il gagne une grande quantité de miel, du Golden Popo et des champs supplémentaires. Le joueur n'a à gérer qu'une seule ruche.<br>
 Le joueur décide d'engager une bataille quand il le souhaite Plus le joueur avance, plus les territoires sont durs à conquérir.<br>
 
-Combat:<pd>
+Combat:
 se déroulent de la manière suivante: le joueur déploie des unités (à gauche de l'écran) qui vont entrer en confrontation avec les unités ennemies (à droite), elles vont se battre jusqu'à ce qu'un des deux camps perdent la bataille. Les unités se battent selon les comportements spécifiques dont elles sont dotées.<br>
 
 
-Autres spécifications:<pd>
+Autres spécifications:
 On ne peut pas "perdre" à proprement parler. Cependant des unités ou des ressources sont perdues lors d'une défaite de conquête.<br>
 Le joueur peut gérer ses troupes (abeilles ouvrières, combattantes et autres). S'il considère qu'il est dans son intérêt (probablement pour limiter ses dépenses en entretien) de sacrifier des abeilles, il peut le faire, sauf pour la Reine pondeuse qui elle, reste en vie constamment et ne coûte pas de frais d'entretien.<br>
-Le but du jeu est de conquérir tous les territoires.<pdbr>
+Le but du jeu est de conquérir tous les territoires.<br>
 (Si le temps le permet): Le joueur peut contrôler (touches directionnelles) une abeille lorsqu'il est sur l'interface principale, et produire du miel en faisant des aller-retours sur des fleurs puis la ruche.<pd>

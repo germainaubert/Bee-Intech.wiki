@@ -28,7 +28,7 @@ Comportement: Comportement de l’unité, quelle unité elle va attaquer en prio
 Bonus offensif: Augmente les dégâts de l’unité contre un certain type d’unité<br>
 Malus offensif: Réduit les dégâts de l’unité contre un certain type d’unité<br>
 
--Abeille de production<br>
+- Abeille de production<br>
 Production: miel produit par seconde<br>
 Champs de prédilection:Les abeilles seront plus ou moins efficaces dans certains champs.<br>
 

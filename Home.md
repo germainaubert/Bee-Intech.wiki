@@ -1,5 +1,5 @@
 Vous aimez le capitalisme à outrance ? Oui ?! Alors ce jeu est fait pour vous ! Votre mission: gérer une ruche et la faire proliférer! Entre gestion de vos unités et conquête du monde vous pourrez mettre à profit l'esprit de jeune entrepreneur qui sommeille en vous depuis toujours (tout en sauvant les abeilles) !<br><br>
-Ruche (de base reine des abeilles):<br>
+<b>Ruche<b> (de base reine des abeilles):<br>
 Miel: ressource principale<br>
 Golden Popo: ressource rare du jeu que l'on récupère en attaquant les territoires.<br>
 Champs: Une ruche possède un nombre limité de champs, ces derniers limitent la    production de miel, cela incite le joueur à conquérir des territoires.<br>
@@ -13,7 +13,7 @@ Golden Popo permet aussi d'acheter des améliorations significatives.<br>
 Le joueur peut voir la quantité de miel produite par les abeilles ainsi que le coût total d’entretien de ses unités.<br>
 
 
-Abeille:<br>
+<b>Abeille<b>:<br>
  Coût d'entretien: Miel consommé par l’abeille, donc plus de miel = plus de troupes.<br>
 Classe: Il existe au sein des abeilles des classes ayant des spécificités particulières. Il y a par  exemple des abeilles pour la récolte des champs et  d'autres pour le combat.<br>
 Niveau d'amélioration: Nombre d’améliorations que l’abeille a reçu, ces amélioration pourront augmenter ses stats comme son attaque ou sa production par exemple.<br>

@@ -1,4 +1,4 @@
-Vous aimez le capitalisme à outrance ? Oui ?! Alors ce jeu est fait pour vous ! Votre mission: gérer une ruche et la faire proliférer! Entre gestion de vos unités et conquête du monde vous pourrez mettre à profit l'esprit de jeune entrepreneur qui sommeille en vous depuis toujours (tout en sauvant les abeilles) !<br>
+Vous aimez le capitalisme à outrance ? Oui ?! Alors ce jeu est fait pour vous ! Votre mission: gérer une ruche et la faire proliférer! Entre gestion de vos unités et conquête du monde vous pourrez mettre à profit l'esprit de jeune entrepreneur qui sommeille en vous depuis toujours (tout en sauvant les abeilles) !<br><br>
 Ruche (de base reine des abeilles):<br>
 Miel: ressource principale<br>
 Golden Popo: ressource rare du jeu que l'on récupère en attaquant les territoires.<br>

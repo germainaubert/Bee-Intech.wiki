@@ -13,7 +13,7 @@ Golden Popo permet aussi d'acheter des améliorations significatives.<br>
 Le joueur peut voir la quantité de miel produite par les abeilles ainsi que le coût total d’entretien de ses unités.<br>
 
 
-<b>Abeille<b>:<br>
+<b>Abeille</b>:<br>
  Coût d'entretien: Miel consommé par l’abeille, donc plus de miel = plus de troupes.<br>
 Classe: Il existe au sein des abeilles des classes ayant des spécificités particulières. Il y a par  exemple des abeilles pour la récolte des champs et  d'autres pour le combat.<br>
 Niveau d'amélioration: Nombre d’améliorations que l’abeille a reçu, ces amélioration pourront augmenter ses stats comme son attaque ou sa production par exemple.<br>
@@ -34,16 +34,16 @@ Champs de prédilection:Les abeilles seront plus ou moins efficaces dans certain
 
 
 
-Territoire :<br>
+<b>Territoire</b> :<br>
 Les autres ruches n'attaquent pas, un territoire conquis l'est définitivement (susceptible de changer)<br>
 Une fois une ruche (=territoire) conquis, les abeilles de cette dernière se rallient aux troupes du joueur. De plus il gagne une grande quantité de miel, du Golden Popo et des champs supplémentaires. Le joueur n'a à gérer qu'une seule ruche.<br>
 Le joueur décide d'engager une bataille quand il le souhaite Plus le joueur avance, plus les territoires sont durs à conquérir.<br>
 
-Combat:
+<b>Combat</b>:
 se déroulent de la manière suivante: le joueur déploie des unités (à gauche de l'écran) qui vont entrer en confrontation avec les unités ennemies (à droite), elles vont se battre jusqu'à ce qu'un des deux camps perdent la bataille. Les unités se battent selon les comportements spécifiques dont elles sont dotées.<br>
 
 
-Autres spécifications:
+<b>Autres spécifications</b>:
 On ne peut pas "perdre" à proprement parler. Cependant des unités ou des ressources sont perdues lors d'une défaite de conquête.<br>
 Le joueur peut gérer ses troupes (abeilles ouvrières, combattantes et autres). S'il considère qu'il est dans son intérêt (probablement pour limiter ses dépenses en entretien) de sacrifier des abeilles, il peut le faire, sauf pour la Reine pondeuse qui elle, reste en vie constamment et ne coûte pas de frais d'entretien.<br>
 Le but du jeu est de conquérir tous les territoires.<br>

@@ -48,3 +48,4 @@ On ne peut pas "perdre" à proprement parler. Cependant des unités ou des resso
 Le joueur peut gérer ses troupes (abeilles ouvrières, combattantes et autres). S'il considère qu'il est dans son intérêt (probablement pour limiter ses dépenses en entretien) de sacrifier des abeilles, il peut le faire, sauf pour la Reine pondeuse qui elle, reste en vie constamment et ne coûte pas de frais d'entretien.<br>
 Le but du jeu est de conquérir tous les territoires.<br>
 (Si le temps le permet): Le joueur peut contrôler (touches directionnelles) une abeille lorsqu'il est sur l'interface principale, et produire du miel en faisant des aller-retours sur des fleurs puis la ruche.<pd>
+Le projet sera développé en suivant le format MVC.
